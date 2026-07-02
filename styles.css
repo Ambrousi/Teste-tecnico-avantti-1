@@ -1,0 +1,1733 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Nunito Sans', sans-serif;
+  background-color: #FFFFFF;
+  color: #000000;
+  font-size: 13px; 
+  line-height: 1.4;
+  overflow-x: clip; 
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input {
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.top-bar {
+  width: 100%;
+  height: 26px; 
+  background-color: #005CFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.top-bar__text {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 12px; 
+  font-weight: 700;
+  line-height: 18px;
+  color: #FFFFFF;
+}
+
+.top-bar__text .coupon-highlight {
+  background-color: #6220C1;
+  border-radius: 3px;
+  padding: 1px 5px;
+  display: inline-block;
+}
+
+.header {
+  width: 100%;
+  background-color: #FFFFFF;
+  box-shadow: 0px 0px 6px 0px rgba(0, 0, 0, 0.12); 
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header__main {
+  max-width: 1200px; 
+  margin: 0 auto;
+  padding: 12px 24px; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.header__logo {
+  flex-shrink: 0;
+}
+
+.header__logo img {
+  height: 22px; 
+  width: auto;
+}
+
+
+.header__search {
+  flex: 1;
+  max-width: 480px; 
+  position: relative;
+}
+
+.header__search-input {
+  width: 100%;
+  height: 34px; 
+  border: 1px solid #DDDDDD;
+  border-radius: 8px;
+  padding: 0 40px 0 16px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 17px;
+  color: #000000;
+}
+
+.header__search-input::placeholder {
+  color: #999999;
+}
+
+.header__search-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header__search-btn svg {
+  width: 16px;
+  height: 16px;
+  color: #666666;
+}
+
+.header__search-result {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  background-color: #FFFFFF;
+  border: 1px solid #005CFF;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #005CFF;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.08);
+  z-index: 110;
+  display: none;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.header__user {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header__user-icon {
+  width: 18px;
+  height: 20px;
+}
+
+.header__user-text {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 13px;
+  color: #000000;
+}
+
+.header__user-text span {
+  display: block;
+}
+
+.header__cart {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.header__cart-icon {
+  width: 22px;
+  height: 21px;
+}
+
+.header__cart-badge {
+  position: absolute;
+  top: -5px;
+  right: -7px;
+  width: 17px;
+  height: 17px;
+  background-color: #005CFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Nunito', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 10px;
+  color: #FFFFFF;
+}
+
+.header__nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6px 24px 10px;
+}
+
+.header__nav-list {
+  display: flex;
+  align-items: center;
+  gap: 32px; 
+}
+
+.header__nav-item a {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px; 
+  font-weight: 600;
+  line-height: 18px;
+  color: #000000;
+  transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
+}
+
+.header__nav-item a:hover {
+  color: #005CFF;
+}
+
+.header__nav-item--categories {
+  position: relative;
+}
+
+.header__nav-item--categories > a {
+  font-weight: 700;
+}
+
+.header__hamburger {
+  display: none; 
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.header__nav-item--categories a .menu-icon {
+  width: 14px;
+  height: 10px;
+  stroke: #000000;
+  margin-right: 6px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.header__nav-item--categories:hover a .menu-icon path {
+  stroke: #005CFF;
+}
+
+.arrow-icon {
+  width: 10px;
+  height: 6px;
+  margin-left: 6px;
+  transition: transform 0.2s ease;
+}
+
+.header__nav-item--categories:hover .arrow-icon {
+  transform: rotate(180deg);
+}
+
+.mega-menu {
+  position: absolute;
+  top: 100%;
+  left: -24px;
+  width: 100vw;
+  max-width: 1200px;
+  background-color: #FFFFFF;
+  border: 1px solid #DDDDDD;
+  border-radius: 0px 0px 8px 8px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+  padding: 24px 32px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+  z-index: 99;
+}
+
+.header__nav-item--categories:hover .mega-menu,
+.mega-menu.mega-menu--active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.mega-menu__content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) 200px;
+  gap: 24px;
+}
+
+.mega-menu__column-title {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 18px;
+  color: #005CFF;
+  margin-bottom: 10px;
+}
+
+.mega-menu__list li {
+  margin-bottom: 6px;
+}
+
+.mega-menu__list a {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #656565;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+  display: block;
+}
+
+.mega-menu__list a:hover {
+  color: #005CFF;
+  padding-left: 4px;
+}
+
+.mega-menu__banner {
+  width: 200px;
+  height: 240px;
+  border-radius: 8px;
+  background-image: url('assets/banner-2.png');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+
+.mega-menu__banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(89deg, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0) 100%);
+  z-index: 1;
+}
+
+.mega-menu__banner-content {
+  position: relative;
+  z-index: 2;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mega-menu__banner-title {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 21px;
+  color: #FFFFFF;
+}
+
+.mega-menu__banner-btn {
+  font-family: 'Heebo', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 14px;
+  color: #FFFFFF;
+  text-decoration: underline;
+  text-transform: lowercase;
+  transition: opacity 0.2s ease;
+}
+
+.mega-menu__banner-btn:hover {
+  opacity: 0.8;
+}
+
+.hero {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero__slider {
+  position: relative;
+  width: 100%;
+}
+
+.hero__slide {
+  width: 100%;
+  height: 420px; 
+  background-color: #E7E7EA;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero__slide-inner {
+  width: 1200px; 
+  height: 420px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.hero__slide-image {
+  position: absolute;
+  left: 0px;
+  top: 0;
+  width: 580px; 
+  height: 420px;
+  object-fit: cover;
+}
+
+.hero__content {
+  position: absolute;
+  left: 680px; 
+  top: 110px; 
+  width: 480px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  z-index: 2;
+}
+
+.hero__title {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 76px; 
+  font-weight: 700;
+  line-height: 90px;
+  color: #000000;
+}
+
+.hero__br-mobile {
+  display: none;
+}
+
+.hero__title-light {
+  font-weight: 300;
+}
+
+.hero__subtitle {
+  font-family: 'Nunito', sans-serif;
+  font-size: 20px; 
+  font-weight: 700;
+  line-height: 26px;
+  color: #005CFF;
+}
+
+.hero__discount {
+  font-family: 'Nunito', sans-serif;
+  font-size: 48px; 
+  font-weight: 700;
+  line-height: 58px;
+  color: #005CFF;
+}
+
+.section {
+  max-width: 1200px; 
+  margin: 0 auto;
+  padding: 32px 24px; 
+}
+
+.section__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px; 
+  position: relative;
+}
+
+.section__title {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 20px; 
+  font-weight: 700;
+  line-height: 27px;
+  color: #000000;
+}
+
+.section__more-link {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 18px;
+  color: #000000;
+}
+
+.section__more-link:hover {
+  color: #005CFF;
+}
+
+.products-grid {
+  position: relative;
+  width: 100%;
+}
+
+.products-grid__nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px; 
+  height: 32px;
+  background-color: #FFFFFF;
+  border: 1px solid #005CFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #005CFF;
+  z-index: 10;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.products-grid__nav:hover {
+  background-color: #005CFF;
+  color: #FFFFFF;
+}
+
+.products-grid__nav--prev {
+  left: -12px;
+}
+
+.products-grid__nav--next {
+  right: -12px;
+}
+
+.products-grid__nav svg {
+  width: 12px;
+  height: 10px;
+}
+
+.product-card {
+  width: 100%;
+  max-width: 238px;
+  height: 350px; 
+  background-color: #FFFFFF;
+  border: 1px solid #DDDDDD;
+  border-radius: 8px; 
+  position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card__badge {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  padding: 0 4px;
+  height: 18px; 
+  border-radius: 3px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 9px; 
+  font-weight: 700;
+  line-height: 18px;
+  color: #FFFFFF;
+  z-index: 2;
+}
+
+.product-card__badge--new {
+  background-color: #5EC0BE;
+}
+
+.product-card__badge--dark {
+  background-color: #00264E;
+}
+
+.product-card__image {
+  width: 184px;
+  height: 184px;
+  margin: 6px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.product-card__image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.product-card__info {
+  padding: 12px 12px 0; 
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  align-items: flex-start;
+}
+
+.product-card__name {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 12px; 
+  font-weight: 400;
+  line-height: 16px;
+  color: #303030;
+  height: 32px; 
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 2px;
+}
+
+.product-card__price-row {
+  display: flex;
+  align-items: center;
+  gap: 8px; 
+}
+
+.product-card__old-price {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 11px; 
+  font-weight: 400;
+  line-height: 15px;
+  color: #656565;
+  text-decoration: line-through;
+}
+
+.product-card__discount-tag {
+  background-color: #5EC0BE;
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 10px; 
+  font-weight: 700;
+  line-height: 12px;
+  color: #FFFFFF;
+}
+
+.product-card__price {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 18px;
+  color: #000000;
+}
+
+.product-card__installments {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 11px; 
+  font-weight: 700;
+  line-height: 15px;
+  color: #303030;
+}
+
+.product-card__buy-btn {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  right: 8px;
+  height: 32px; 
+  background-color: #005CFF;
+  border-radius: 6px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 12px; 
+  font-weight: 700;
+  line-height: 32px;
+  color: #FFFFFF;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+.product-card__buy-btn:hover {
+  background-color: #0046c7;
+}
+
+
+.carousel-dots {
+  position: static !important;
+  width: auto !important;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 12px; 
+}
+
+.carousel-dots__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #DDDDDD;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.carousel-dots__dot--active {
+  background-color: #005CFF;
+}
+
+.products-grid__container.swiper {
+  display: block;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.products-grid__container .swiper-wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 0;
+}
+
+.products-grid__nav.swiper-button-disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.content-banner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px; 
+}
+
+.content-banner__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px; 
+  overflow: hidden;
+  background-color: transparent;
+}
+
+.content-banner__image {
+  width: 540px;
+  height: 600px;
+  background-color: #C2C2C2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 8px; 
+}
+
+.content-banner__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.content-banner__text {
+  max-width: 360px; 
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  background-color: transparent;
+}
+
+.content-banner__title {
+  font-family: 'Nunito', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 36px;
+  color: #000000;
+  text-transform: uppercase;
+}
+
+.content-banner__description {
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #000000;
+}
+
+
+.features-section {
+  width: 100%;
+  background-color: #DEDEDE;
+  padding: 32px 0; 
+}
+
+.features-section__inner {
+  max-width: 1100px; 
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.features-section__image {
+  width: 540px; 
+  height: 500px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.features-section__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.features-section__content {
+  width: 460px;
+  height: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px; 
+  justify-content: space-between;
+}
+
+.features-section__title {
+  font-family: 'Nunito', sans-serif;
+  font-size: 24px; 
+  font-weight: 700;
+  line-height: 32px;
+  color: #4F4F4F;
+  text-align: center;
+  margin: 0;
+}
+
+.feature-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.feature-item__icon {
+  width: 70px; 
+  height: 70px;
+  flex-shrink: 0;
+}
+
+.feature-item__icon img {
+  width: 100%;
+  height: 100%;
+}
+
+.feature-item__text {
+  flex: 1;
+  color: #4F4F4F;
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px; 
+  font-weight: 400;
+  line-height: 20px;
+  margin: 0;
+  text-align: left;
+}
+
+.contact-banner {
+  position: relative;
+  width: 100%;
+  height: 500px; 
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-banner__bg-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.contact-banner__bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(4px);
+  transform: scale(1.05);
+}
+
+.contact-banner__overlay {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 0;
+  width: 100%;
+  height: 110px; 
+  background-color: #005CFF;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-banner__content {
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.contact-banner__text {
+  font-family: 'Nunito', sans-serif;
+  font-size: 26px; 
+  font-weight: 700;
+  line-height: 36px;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+
+.newsletter {
+  width: 100%;
+  background-color: #FFFFFF;
+  padding: 32px 0; 
+  box-sizing: border-box;
+}
+
+.newsletter__inner {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.newsletter__title {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 16px; 
+  font-weight: 700;
+  line-height: 22px;
+  color: #000000;
+  text-align: center;
+  margin: 0 0 16px 0;
+}
+
+.newsletter__card {
+  width: 100%;
+  height: 132px; 
+  background-color: #DEDEDE;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.newsletter__form {
+  width: 880px; 
+  height: 40px; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  box-sizing: border-box;
+}
+
+.newsletter__input-group {
+  width: 240px; 
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.newsletter__input {
+  width: 100%;
+  height: 40px;
+  background-color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  padding: 0 16px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px;
+  line-height: 17px;
+  color: #303030;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.newsletter__input::placeholder {
+  color: #999999;
+}
+
+.newsletter__btn {
+  width: 100px; 
+  height: 40px;
+  background-color: #005CFF;
+  border-radius: 6px;
+  border: none;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 40px;
+  color: #FFFFFF;
+  text-align: center;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.newsletter__btn:hover {
+  background-color: #0046c7;
+}
+
+.newsletter__consent {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 240px;
+  cursor: pointer;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.newsletter__checkbox {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.newsletter__checkbox-custom {
+  width: 14px;
+  height: 14px;
+  background-color: #FFFFFF;
+  border: 1px solid #DDDDDD;
+  border-radius: 3px;
+  display: inline-block;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.newsletter__checkbox:checked ~ .newsletter__checkbox-custom {
+  background-color: #005CFF;
+  border-color: #005CFF;
+}
+
+.newsletter__checkbox-custom::after {
+  content: "";
+  position: absolute;
+  display: none;
+  left: 4px;
+  top: 1px;
+  width: 3px;
+  height: 7px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.newsletter__checkbox:checked ~ .newsletter__checkbox-custom::after {
+  display: block;
+}
+
+.newsletter__consent-text {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 11px; 
+  font-weight: 700;
+  line-height: 15px;
+  color: #656565;
+}
+
+.footer {
+  width: 100%;
+  background-color: #F5F5F5;
+}
+
+.footer__main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px; 
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer__column {
+  flex: 1;
+}
+
+.footer__column--brand {
+  display: flex;
+  flex-direction: column;
+  gap: 24px; 
+  align-items: flex-start;
+  max-width: 194px;
+}
+
+.footer__logo {
+  width: 120px; 
+  height: 22px;
+  object-fit: contain;
+}
+
+.footer__socials {
+  width: 150px; 
+  height: 20px;
+  object-fit: contain;
+}
+
+.footer__column-title {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 18px;
+  color: #000000;
+  margin-bottom: 8px; 
+}
+
+.footer__column-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer__column-list li {
+  margin-bottom: 4px;
+}
+
+.footer__column-list a {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px; 
+  font-weight: 400;
+  line-height: 24px;
+  color: #303030;
+  transition: color 0.2s ease;
+}
+
+.footer__column-list a:hover {
+  color: #005CFF;
+}
+
+.footer__contact-text {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px; 
+  font-weight: 400;
+  line-height: 24px; 
+  color: #303030;
+}
+
+.footer__contact-text p {
+  margin: 0 0 2px 0;
+}
+
+.footer__contact-hours-label {
+  font-weight: 700;
+  margin-top: 6px !important;
+}
+
+.footer__payments {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 48px; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer__payment-flags {
+  width: 420px; 
+  height: 18px;
+  object-fit: contain;
+}
+
+.footer__bottom {
+  background-color: #FFFFFF;
+  padding: 32px 0; 
+  border-top: 1px solid #DDDDDD;
+}
+
+.footer__bottom-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px; 
+}
+
+.footer__bottom-text {
+  max-width: 1074px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 18px; 
+  color: #303030;
+  text-align: center;
+  margin: 0;
+}
+
+.footer__bottom-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer__bottom-logos img {
+  width: 220px; 
+  height: 24px;
+  object-fit: contain;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+@media (max-width: 1024px) {
+  .hero__slide-image {
+    width: 420px;
+    height: auto;
+    left: 10px;
+  }
+  .hero__content {
+    left: 450px;
+  }
+  .hero__title {
+    font-size: 60px;
+    line-height: 70px;
+  }
+  
+  .content-banner__image {
+    width: 40%;
+  }
+  .features-section__image {
+    width: 40%;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+  }
+
+  .header__main {
+    padding: 10px 16px;
+    gap: 10px;
+  }
+
+  .header__hamburger {
+    display: block;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .header__hamburger svg {
+    width: 18px;
+    height: 14px;
+  }
+
+  .header__search {
+    order: 3;
+    max-width: 100%;
+    width: 100%;
+    flex: none;
+    margin-top: 6px;
+  }
+
+  .header__main {
+    flex-wrap: wrap;
+  }
+
+  .header__actions {
+    gap: 12px;
+  }
+
+  .header__user-text {
+    display: none;
+  }
+
+  .header__nav {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 260px;
+    height: 100vh;
+    background-color: #FFFFFF;
+    box-shadow: 3px 0px 18px rgba(0, 0, 0, 0.15);
+    z-index: 999;
+    padding: 48px 20px 20px;
+    transition: left 0.3s ease;
+    overflow-y: auto;
+  }
+
+  .header__nav--open {
+    left: 0;
+  }
+
+  .header__nav-list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .header__nav::before {
+    content: "Fechar ✕";
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #303030;
+    cursor: pointer;
+  }
+
+  .mega-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    display: none;
+    width: 100%;
+    box-shadow: none;
+    border: none;
+    padding: 0;
+    margin-top: 6px;
+  }
+
+  .mega-menu__content {
+    grid-template-columns: 1fr;
+    padding: 12px 8px;
+    gap: 16px;
+    border: none;
+  }
+
+  .mega-menu__banner {
+    display: none;
+  }
+
+  .top-bar {
+    height: auto;
+    padding: 6px 16px;
+  }
+
+  .top-bar__text {
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  .hero__slide {
+    height: 300px; 
+    position: relative;
+    background-color: #ECECEC;
+    padding: 0;
+  }
+
+  .hero__slide-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    display: block;
+  }
+
+  .hero__slide-image {
+    position: absolute;
+    left: -30px; 
+    top: 0;
+    width: 55%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right;
+  }
+
+  .hero__content {
+    position: absolute;
+    right: 16px;
+    left: auto !important; 
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44%;
+    height: auto !important; 
+    justify-content: flex-start !important; 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    gap: 2px !important; 
+    padding: 0;
+    box-shadow: none;
+    box-sizing: border-box;
+    z-index: 2;
+  }
+
+  .hero__br-mobile {
+    display: inline !important;
+  }
+
+  .hero__title {
+    font-size: 32px; 
+    line-height: 32px;
+    font-weight: 700;
+    margin: 0;
+    color: #000000;
+  }
+
+  .hero__subtitle {
+    font-size: 9px; 
+    line-height: 12px;
+    color: #005CFF;
+    font-weight: 700;
+    margin: 4px 0 0 0;
+  }
+
+  .hero__discount {
+    font-size: 26px; 
+    line-height: 30px;
+    color: #005CFF;
+    font-weight: 700;
+    margin: 2px 0 0 0;
+  }
+
+  .product-card {
+    height: auto;
+    min-height: 290px;
+    padding-bottom: 40px;
+  }
+
+  .product-card__image {
+    width: 100%;
+    height: 120px;
+    margin-top: 6px;
+  }
+
+  .product-card__image img {
+    max-width: 90%;
+    max-height: 90%;
+  }
+
+  .product-card__info {
+    padding: 8px 8px 0;
+    gap: 2px;
+  }
+
+  .product-card__name {
+    font-size: 11px;
+    line-height: 14px;
+    height: 28px;
+  }
+
+  .product-card__price-row {
+    gap: 4px;
+  }
+
+  .product-card__old-price {
+    font-size: 9px;
+    line-height: 12px;
+  }
+
+  .product-card__discount-tag {
+    font-size: 9px;
+    line-height: 11px;
+    padding: 0 4px;
+  }
+
+  .product-card__price {
+    font-size: 12px;
+    line-height: 15px;
+  }
+
+  .product-card__installments {
+    font-size: 9px;
+    line-height: 12px;
+  }
+
+  .product-card__buy-btn {
+    height: 28px;
+    line-height: 28px;
+    font-size: 11px;
+    bottom: 6px;
+    left: 6px;
+    right: 6px;
+  }
+
+ 
+  .content-banner {
+    padding: 24px 0;
+  }
+
+  .content-banner__inner {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .content-banner__image {
+    width: 100%;
+    height: 300px;
+    border-radius: 0; 
+  }
+
+  .content-banner__text {
+    max-width: 100%;
+    padding: 0 16px;
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  .content-banner__title {
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .content-banner__description {
+    font-size: 13px;
+    line-height: 18px;
+  }
+
+  #lancamentos-2 {
+    display: none !important;
+  }
+
+  .features-section {
+    padding: 24px 16px;
+  }
+
+  .features-section__inner {
+    flex-direction: column-reverse;
+    gap: 20px;
+  }
+
+  .features-section__image {
+    width: 100%;
+    height: 240px;
+  }
+
+  .features-section__content {
+    width: 100%;
+    height: auto;
+    gap: 20px;
+  }
+
+  .feature-item {
+    gap: 12px;
+  }
+
+  .feature-item__icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .feature-item__text {
+    width: auto;
+  }
+
+  .contact-banner {
+    height: 360px; 
+  }
+
+  .contact-banner__overlay {
+    top: 50%;
+    transform: translateY(-50%);
+    height: auto;
+    padding: 24px 0;
+  }
+
+  .contact-banner__text {
+    font-size: 18px; 
+    line-height: 26px;
+  }
+
+  .newsletter {
+    padding: 24px 0;
+  }
+
+  .newsletter__inner {
+    padding: 0 16px;
+  }
+
+  .newsletter__card {
+    height: auto;
+    padding: 24px 16px;
+  }
+
+  .newsletter__form {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    gap: 12px;
+  }
+
+  .newsletter__input-group,
+  .newsletter__input,
+  .newsletter__btn,
+  .newsletter__consent {
+    width: 100%;
+  }
+
+  .newsletter__consent {
+    justify-content: center;
+  }
+
+  .footer__main {
+    flex-direction: column;
+    align-items: stretch; 
+    gap: 0;
+    padding: 24px 16px;
+  }
+
+  .footer__column {
+    border-bottom: 1px solid #E5E5E5;
+    padding: 12px 0;
+    width: 100%;
+    text-align: left;
+    box-sizing: border-box;
+    align-items: stretch;
+  }
+
+  .footer__column--brand {
+    border-bottom: none;
+    align-items: center !important;
+    text-align: center !important;
+    padding-bottom: 24px;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 16px;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  .footer__column-title {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    padding: 4px 0;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #000000;
+  }
+
+  .footer__column-title::after {
+    content: "+";
+    font-family: monospace;
+    font-size: 18px;
+    font-weight: 400;
+    color: #000000;
+    transition: transform 0.2s ease;
+  }
+
+  .footer__column--open .footer__column-title::after {
+    content: "−";
+  }
+
+  .footer__column-list,
+  .footer__contact-text {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .footer__column--open .footer__column-list,
+  .footer__column--open .footer__contact-text {
+    max-height: 300px;
+    padding-top: 12px;
+    padding-bottom: 8px;
+  }
+
+  .footer__payments {
+    padding: 24px 16px;
+  }
+
+  .footer__payment-flags {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+  }
+
+  .footer__bottom-container {
+    gap: 16px;
+  }
+
+  .footer__bottom-logos img {
+    width: 180px;
+    height: auto;
+  }
+}

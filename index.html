@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Avantti - Loja online com as melhores ofertas. Ganhe R$10,00 de desconto no seu primeiro pedido!">
+  <title>Avantti - Loja Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Nunito+Sans:wght@400;600;700&family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-bar" id="top-bar">
+    <p class="top-bar__text">
+      Ganhe &nbsp;<span class="coupon-highlight">R$10,00</span>&nbsp; de desconto no seu primeiro pedido. Utilize o cupom DESCONTO10
+    </p>
+  </div>
+
+  <header class="header" id="header">
+    <div class="header__main">
+      <button class="header__hamburger" id="hamburger-btn" aria-label="Menu">
+        <svg viewBox="0 0 18 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 2H18M0 7H18M0 12H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <a href="#" class="header__logo" id="logo">
+        <img src="assets/logo.svg" alt="Avantti Logo">
+      </a>
+
+      <div class="header__search" id="search-bar">
+        <input type="text" class="header__search-input" placeholder="Digite aqui o que você procura" id="search-input">
+        <button class="header__search-btn" id="search-btn" aria-label="Buscar">
+          <svg viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M13.5 13.5L17.5 17.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </button>
+        <div class="header__search-result" id="search-result" style="display: none;"></div>
+      </div>
+
+      <div class="header__actions">
+        <a href="#" class="header__user" id="user-link">
+          <img src="assets/user-icon.svg" alt="" class="header__user-icon">
+          <div class="header__user-text">
+            <span>Olá,</span>
+            <span>Nome cliente!</span>
+          </div>
+        </a>
+
+        <a href="#" class="header__cart" id="cart-link">
+          <img src="assets/cart-icon.svg" alt="Carrinho" class="header__cart-icon">
+          <span class="header__cart-badge">2</span>
+        </a>
+      </div>
+    </div>
+
+    <nav class="header__nav" id="main-nav">
+      <ul class="header__nav-list">
+        <li class="header__nav-item header__nav-item--categories" id="categories-wrapper">
+          <a href="#" id="nav-categories">
+            <svg class="menu-icon" viewBox="0 0 18 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M0 1H18M0 6H18M0 11H18" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            Todas as Categorias
+            <svg class="arrow-icon" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1 1L7 9L13 1" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+
+          <div class="mega-menu" id="mega-menu">
+            <div class="mega-menu__overlay"></div>
+            <div class="mega-menu__content">
+              <div class="mega-menu__column">
+                <h4 class="mega-menu__column-title">Categoria</h4>
+                <ul class="mega-menu__list">
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                </ul>
+              </div>
+
+              <div class="mega-menu__column">
+                <h4 class="mega-menu__column-title">Categoria</h4>
+                <ul class="mega-menu__list">
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                </ul>
+              </div>
+
+              <div class="mega-menu__column">
+                <h4 class="mega-menu__column-title">Categoria</h4>
+                <ul class="mega-menu__list">
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                  <li><a href="#">Categoria</a></li>
+                </ul>
+              </div>
+
+              <div class="mega-menu__banner">
+                <div class="mega-menu__banner-overlay"></div>
+                <div class="mega-menu__banner-content">
+                  <h4 class="mega-menu__banner-title">Confira os <br>Produtos<br>Que acabaram<br>De chegar</h4>
+                  <a href="#" class="mega-menu__banner-btn">ver todos</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="header__nav-item"><a href="#" id="nav-dept-1">Departamento</a></li>
+        <li class="header__nav-item"><a href="#" id="nav-dept-2">Departamento</a></li>
+        <li class="header__nav-item"><a href="#" id="nav-dept-3">Departamento</a></li>
+        <li class="header__nav-item"><a href="#" id="nav-dept-4">Departamento</a></li>
+        <li class="header__nav-item"><a href="#" id="nav-dept-5">Departamento</a></li>
+        <li class="header__nav-item"><a href="#" id="nav-dept-6">Departamento</a></li>
+        <li class="header__nav-item"><a href="#" id="nav-dept-7">Departamento</a></li>
+        <li class="header__nav-item"><a href="#" id="nav-dept-8">Departamento</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero__slider">
+      <div class="hero__slide">
+        <div class="hero__slide-inner">
+          <img src="assets/hero-banner.png" alt="Super Sale Banner" class="hero__slide-image">
+          <div class="hero__content">
+            <h1 class="hero__title">SUPER<br class="hero__br-mobile"><span class="hero__title-light">SALE</span></h1>
+            <p class="hero__subtitle">ITENS SELECIONADOS COM ATÉ</p>
+            <p class="hero__discount">50%OFF</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="lancamentos">
+    <div class="section__header">
+      <h2 class="section__title">Lançamentos</h2>
+      <a href="#" class="section__link" id="lancamentos-ver-mais">Ver mais</a>
+    </div>
+
+    <div class="products-grid">
+      <button class="products-grid__nav products-grid__nav--prev" id="lancamentos-prev" aria-label="Anterior">
+        <svg viewBox="0 0 12 11" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 5.5H2M2 5.5L6 1.5M2 5.5L6 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <div class="products-grid__container swiper" id="lancamentos-container">
+        <div class="swiper-wrapper">
+          <article class="swiper-slide product-card" id="product-1">
+            <span class="product-card__badge product-card__badge--new">Novo</span>
+            <div class="product-card__image">
+              <img src="assets/product-placeholder.png" alt="Produto 1">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__name">&lt;h3&gt; Lorem ipsum dolor sit amet, consectetuer adipiscing elit &lt;/h3&gt;</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__old-price">R$ 100,00</span>
+                <span class="product-card__discount-tag">10% off</span>
+              </div>
+              <span class="product-card__price">R$79,90</span>
+              <span class="product-card__installments">Ou em até 10x de R$ 7,90</span>
+            </div>
+            <button class="product-card__buy-btn" id="buy-btn-1">Comprar</button>
+          </article>
+
+          <article class="swiper-slide product-card" id="product-2">
+            <span class="product-card__badge product-card__badge--dark">Novo</span>
+            <div class="product-card__image">
+              <img src="assets/product-2.png" alt="Produto 2">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__name">&lt;h3&gt; Lorem ipsum dolor sit amet, consectetuer adipiscing elit &lt;/h3&gt;</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__old-price">R$ 100,00</span>
+                <span class="product-card__discount-tag">10% off</span>
+              </div>
+              <span class="product-card__price">R$79,90</span>
+              <span class="product-card__installments">Ou em até 10x de R$ 7,90</span>
+            </div>
+            <button class="product-card__buy-btn" id="buy-btn-2">Comprar</button>
+          </article>
+
+          <article class="swiper-slide product-card" id="product-3">
+            <span class="product-card__badge product-card__badge--dark">Novo</span>
+            <div class="product-card__image">
+              <img src="assets/product-2.png" alt="Produto 3">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__name">&lt;h3&gt; Lorem ipsum dolor sit amet, consectetuer adipiscing elit &lt;/h3&gt;</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__old-price">R$ 100,00</span>
+                <span class="product-card__discount-tag">10% off</span>
+              </div>
+              <span class="product-card__price">R$79,90</span>
+              <span class="product-card__installments">Ou em até 10x de R$ 7,90</span>
+            </div>
+            <button class="product-card__buy-btn" id="buy-btn-3">Comprar</button>
+          </article>
+
+          <article class="swiper-slide product-card" id="product-4">
+            <span class="product-card__badge product-card__badge--dark">Novo</span>
+            <div class="product-card__image">
+              <img src="assets/product-2.png" alt="Produto 4">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__name">&lt;h3&gt; Lorem ipsum dolor sit amet, consectetuer adipiscing elit &lt;/h3&gt;</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__old-price">R$ 100,00</span>
+                <span class="product-card__discount-tag">10% off</span>
+              </div>
+              <span class="product-card__price">R$79,90</span>
+              <span class="product-card__installments">Ou em até 10x de R$ 7,90</span>
+            </div>
+            <button class="product-card__buy-btn" id="buy-btn-4">Comprar</button>
+          </article>
+
+          <article class="swiper-slide product-card" id="product-5">
+            <span class="product-card__badge product-card__badge--dark">Novo</span>
+            <div class="product-card__image">
+              <img src="assets/product-2.png" alt="Produto 5">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__name">&lt;h3&gt; Lorem ipsum dolor sit amet, consectetuer adipiscing elit &lt;/h3&gt;</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__old-price">R$ 100,00</span>
+                <span class="product-card__discount-tag">10% off</span>
+              </div>
+              <span class="product-card__price">R$79,90</span>
+              <span class="product-card__installments">Ou em até 10x de R$ 7,90</span>
+            </div>
+            <button class="product-card__buy-btn" id="buy-btn-5">Comprar</button>
+          </article>
+        </div>
+      </div>
+
+      <button class="products-grid__nav products-grid__nav--next" id="lancamentos-next" aria-label="Próximo">
+        <svg viewBox="0 0 12 11" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 5.5H10M10 5.5L6 1.5M10 5.5L6 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="carousel-dots" id="lancamentos-dots">
+      <span class="carousel-dots__dot carousel-dots__dot--active"></span>
+      <span class="carousel-dots__dot"></span>
+      <span class="carousel-dots__dot"></span>
+    </div>
+  </section>
+
+  <section class="content-banner" id="banner-1">
+    <div class="content-banner__inner">
+      <div class="content-banner__image">
+        <img src="assets/mug-mockup.png" alt="Produto em destaque">
+      </div>
+      <div class="content-banner__text">
+        <h2 class="content-banner__title">Lorem Ipsum</h2>
+        <p class="content-banner__description">
+          Duis consectetur metus nec lacus auctor dignissim. Mauris vitae finibus dui. Mauris laoreet lacus ut eleifend viverra. Cras efficitur volutpat dui, in lobortis metus lacinia sit amet. Sed lacinia pharetra magna, vel pulvinar ligula hendrerit a. Maecenas fringilla porttitor tortor eget lacinia. Donec sollicitudin euismod orci, auctor fringilla magna consequat interdum. Fusce sagittis elit a libero commodo egestas efficitur id augue.
+        </p>
+        <p class="content-banner__description">
+          Duis consectetur metus nec lacus auctor dignissim. Mauris vitae finibus dui. Mauris laoreet lacus ut eleifend viverra. Cras efficitur volutpat dui, in lobortis metus lacinia sit amet. Sed lacinia pharetra magna, vel pulvinar ligula hendrerit a. Maecenas fringilla porttitor tortor eget lacinia. Donec sollicitudin euismod orci, auctor fringilla magna consequat interdum. Fusce sagittis elit a libero commodo egestas efficitur id augue.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section" id="features">
+    <div class="features-section__inner">
+      <div class="features-section__content">
+        <h2 class="features-section__title">Lorem ipsum</h2>
+
+        <div class="feature-item" id="feature-1">
+          <div class="feature-item__icon">
+            <img src="assets/feature-icon-1.svg" alt="Ícone recurso 1">
+          </div>
+          <p class="feature-item__text">
+            Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem.
+          </p>
+        </div>
+
+        <div class="feature-item" id="feature-2">
+          <div class="feature-item__icon">
+            <img src="assets/feature-icon-2.svg" alt="Ícone recurso 2">
+          </div>
+          <p class="feature-item__text">
+            Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem.
+          </p>
+        </div>
+
+        <div class="feature-item" id="feature-3">
+          <div class="feature-item__icon">
+            <img src="assets/feature-icon-3.svg" alt="Ícone recurso 3">
+          </div>
+          <p class="feature-item__text">
+            Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem.
+          </p>
+        </div>
+      </div>
+      <div class="features-section__image">
+        <img src="assets/segundo_banner_.png" alt="Nossos diferenciais">
+      </div>
+    </div>
+  </section>
+
+  <section class="content-banner" id="banner-2">
+    <div class="content-banner__inner">
+      <div class="content-banner__image">
+        <img src="assets/mug-mockup.png" alt="Produto em destaque 2">
+      </div>
+      <div class="content-banner__text">
+        <h2 class="content-banner__title">Lorem Ipsum</h2>
+        <p class="content-banner__description">
+          Duis consectetur metus nec lacus auctor dignissim. Mauris vitae finibus dui. Mauris laoreet lacus ut eleifend viverra. Cras efficitur volutpat dui, in lobortis metus lacinia sit amet. Sed lacinia pharetra magna, vel pulvinar ligula hendrerit a. Maecenas fringilla porttitor tortor eget lacinia. Donec sollicitudin euismod orci, auctor fringilla magna consequat interdum. Fusce sagittis elit a libero commodo egestas efficitur id augue.
+        </p>
+        <p class="content-banner__description">
+          Duis consectetur metus nec lacus auctor dignissim. Mauris vitae finibus dui. Mauris laoreet lacus ut eleifend viverra. Cras efficitur volutpat dui, in lobortis metus lacinia sit amet. Sed lacinia pharetra magna, vel pulvinar ligula hendrerit a. Maecenas fringilla porttitor tortor eget lacinia. Donec sollicitudin euismod orci, auctor fringilla magna consequat interdum. Fusce sagittis elit a libero commodo egestas efficitur id augue.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="lancamentos-2">
+    <div class="section__header">
+      <h2 class="section__title">Lançamentos</h2>
+      <a href="#" class="section__link" id="lancamentos-2-ver-mais">Ver mais</a>
+    </div>
+
+    <div class="products-grid">
+      <button class="products-grid__nav products-grid__nav--prev" id="lancamentos-2-prev" aria-label="Anterior">
+        <svg viewBox="0 0 12 11" xmlns="http://www.w3.org/2000/svg">
+          <path d="M10 5.5H2M2 5.5L6 1.5M2 5.5L6 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <div class="products-grid__container swiper" id="lancamentos-2-container">
+        <div class="swiper-wrapper">
+          <article class="swiper-slide product-card" id="product-6">
+            <span class="product-card__badge product-card__badge--dark">Novo</span>
+            <div class="product-card__image">
+              <img src="assets/product-2.png" alt="Produto 6">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__name">&lt;h3&gt; Lorem ipsum dolor sit amet, consectetuer adipiscing elit &lt;/h3&gt;</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__old-price">R$ 100,00</span>
+                <span class="product-card__discount-tag">10% off</span>
+              </div>
+              <span class="product-card__price">R$79,90</span>
+              <span class="product-card__installments">Ou em até 10x de R$ 7,90</span>
+            </div>
+            <button class="product-card__buy-btn" id="buy-btn-6">Comprar</button>
+          </article>
+
+          <article class="swiper-slide product-card" id="product-7">
+            <span class="product-card__badge product-card__badge--dark">Novo</span>
+            <div class="product-card__image">
+              <img src="assets/product-2.png" alt="Produto 7">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__name">&lt;h3&gt; Lorem ipsum dolor sit amet, consectetuer adipiscing elit &lt;/h3&gt;</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__old-price">R$ 100,00</span>
+                <span class="product-card__discount-tag">10% off</span>
+              </div>
+              <span class="product-card__price">R$79,90</span>
+              <span class="product-card__installments">Ou em até 10x de R$ 7,90</span>
+            </div>
+            <button class="product-card__buy-btn" id="buy-btn-7">Comprar</button>
+          </article>
+
+          <article class="swiper-slide product-card" id="product-8">
+            <span class="product-card__badge product-card__badge--dark">Novo</span>
+            <div class="product-card__image">
+              <img src="assets/product-2.png" alt="Produto 8">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__name">&lt;h3&gt; Lorem ipsum dolor sit amet, consectetuer adipiscing elit &lt;/h3&gt;</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__old-price">R$ 100,00</span>
+                <span class="product-card__discount-tag">10% off</span>
+              </div>
+              <span class="product-card__price">R$79,90</span>
+              <span class="product-card__installments">Ou em até 10x de R$ 7,90</span>
+            </div>
+            <button class="product-card__buy-btn" id="buy-btn-8">Comprar</button>
+          </article>
+
+          <article class="swiper-slide product-card" id="product-9">
+            <span class="product-card__badge product-card__badge--dark">Novo</span>
+            <div class="product-card__image">
+              <img src="assets/product-2.png" alt="Produto 9">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__name">&lt;h3&gt; Lorem ipsum dolor sit amet, consectetuer adipiscing elit &lt;/h3&gt;</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__old-price">R$ 100,00</span>
+                <span class="product-card__discount-tag">10% off</span>
+              </div>
+              <span class="product-card__price">R$79,90</span>
+              <span class="product-card__installments">Ou em até 10x de R$ 7,90</span>
+            </div>
+            <button class="product-card__buy-btn" id="buy-btn-9">Comprar</button>
+          </article>
+
+          <article class="swiper-slide product-card" id="product-10">
+            <span class="product-card__badge product-card__badge--dark">Novo</span>
+            <div class="product-card__image">
+              <img src="assets/product-2.png" alt="Produto 10">
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__name">&lt;h3&gt; Lorem ipsum dolor sit amet, consectetuer adipiscing elit &lt;/h3&gt;</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__old-price">R$ 100,00</span>
+                <span class="product-card__discount-tag">10% off</span>
+              </div>
+              <span class="product-card__price">R$79,90</span>
+              <span class="product-card__installments">Ou em até 10x de R$ 7,90</span>
+            </div>
+            <button class="product-card__buy-btn" id="buy-btn-10">Comprar</button>
+          </article>
+        </div>
+      </div>
+
+      <button class="products-grid__nav products-grid__nav--next" id="lancamentos-2-next" aria-label="Próximo">
+        <svg viewBox="0 0 12 11" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 5.5H10M10 5.5L6 1.5M10 5.5L6 9.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="carousel-dots" id="lancamentos-2-dots">
+      <span class="carousel-dots__dot carousel-dots__dot--active"></span>
+      <span class="carousel-dots__dot"></span>
+      <span class="carousel-dots__dot"></span>
+    </div>
+  </section>
+
+  <section class="contact-banner" id="contact">
+    <div class="contact-banner__bg-container">
+      <img src="assets/contact_bg.png" alt="Contact Background" class="contact-banner__bg">
+    </div>
+    <div class="contact-banner__overlay">
+      <div class="contact-banner__content">
+        <p class="contact-banner__text">Entre em contato conosco e verifique a disponibilidade para sua região!</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter" id="newsletter">
+    <div class="newsletter__inner">
+      <h2 class="newsletter__title">Cadastre-se na nossa newsletter</h2>
+      <div class="newsletter__card">
+        <form class="newsletter__form" id="newsletter-form">
+          <div class="newsletter__input-group">
+            <input type="text" class="newsletter__input" placeholder="Digite seu nome" id="newsletter-name" required>
+          </div>
+
+          <div class="newsletter__input-group">
+            <input type="email" class="newsletter__input" placeholder="Digite seu e-mail" id="newsletter-email" required>
+          </div>
+
+          <button type="submit" class="newsletter__btn" id="newsletter-btn">Cadastrar</button>
+
+          <label class="newsletter__consent">
+            <input type="checkbox" class="newsletter__checkbox" id="newsletter-consent" required>
+            <span class="newsletter__checkbox-custom"></span>
+            <span class="newsletter__consent-text">Estou de acordo com a Política de Privacidade</span>
+          </label>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="footer">
+    <div class="footer__main">
+      
+      <div class="footer__column footer__column--brand">
+        <img src="assets/logo.svg" alt="Avantti Logo" class="footer__logo">
+        <img src="assets/footer_socials.png" alt="Nossas Redes Sociais" class="footer__socials">
+      </div>
+
+      <div class="footer__column">
+        <h4 class="footer__column-title">Institucional</h4>
+        <ul class="footer__column-list">
+          <li><a href="#" id="footer-about">Sobre Nós</a></li>
+          <li><a href="#" id="footer-stores">Nossas Lojas</a></li>
+          <li><a href="#" id="footer-policy">Privacidade e Segurança</a></li>
+          <li><a href="#" id="footer-terms">Termos e Condições</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__column">
+        <h4 class="footer__column-title">Central de ajuda</h4>
+        <ul class="footer__column-list">
+          <li><a href="#" id="footer-contact">Fale Conosco</a></li>
+          <li><a href="#" id="footer-shipping">Frete e Entrega</a></li>
+          <li><a href="#" id="footer-exchange">Trocas e Devoluções</a></li>
+          <li><a href="#" id="footer-payments-info">Formas de Pagamento</a></li>
+          <li><a href="#" id="footer-faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__column footer__column--contact">
+        <h4 class="footer__column-title">Atendimento</h4>
+        <div class="footer__contact-text">
+          <p>Telefone: (00) 1234-5678</p>
+          <p>E-mail: exemplo@exemplo.com.br</p>
+          <p class="footer__contact-hours-label">Horário de atendimento:</p>
+          <p>Segunda a Sábado: 07h00 às 23h00</p>
+          <p>Domingos e Feriados: 07h00 às 21h00</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer__payments" id="footer-payments">
+      <img src="assets/payment_icons.png" alt="Bandeiras de Pagamento Aceitas" class="footer__payment-flags">
+    </div>
+
+    <div class="footer__bottom" id="footer-bottom">
+      <div class="footer__bottom-container">
+        <p class="footer__bottom-text">
+          Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla facilisi.
+        </p>
+        <div class="footer__bottom-logos">
+          <img src="assets/footer_logos.png" alt="Selos de segurança e desenvolvimento">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
